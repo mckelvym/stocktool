@@ -1,0 +1,22 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Stocktool
+Bundle-SymbolicName: stocktool; singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Bundle-Activator: stocktool.Activator
+Require-Bundle: org.eclipse.ui,
+ org.eclipse.core.runtime
+Bundle-ActivationPolicy: lazy
+Bundle-RequiredExecutionEnvironment: JavaSE-1.6
+Export-Package: stocktool;
+  uses:="org.eclipse.jface.action,
+   org.eclipse.jface.resource,
+   org.eclipse.ui.application,
+   org.eclipse.ui,
+   org.eclipse.equinox.app,
+   org.eclipse.ui.plugin,
+   org.osgi.framework",
+ stocktool.util;uses:="org.eclipse.swt.events,org.eclipse.swt.widgets",
+ stocktool.views;uses:="org.eclipse.swt.events,org.eclipse.ui.part,org.eclipse.swt.widgets"
+Bundle-ClassPath: lib/log4j-1.2.15.jar,
+ .

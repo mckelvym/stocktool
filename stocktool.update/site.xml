@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+   <feature url="features/stocktool.feature_1.0.0.qualifier.jar" id="stocktool.feature" version="1.0.0.qualifier">
+      <category name="Stocktool Main"/>
+   </feature>
+   <category-def name="Stocktool Main" label="Stocktool Main"/>
+</site>
